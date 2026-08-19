@@ -1,0 +1,3 @@
+# Tkinter is included with most Python installations.
+# Pillow is optional and can be used for image previews.
+Pillow>=10.0

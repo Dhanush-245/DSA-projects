@@ -1,0 +1,13 @@
+python 100
+pygame 55
+pytorch 80
+pycharm 60
+pyramid 30
+javascript 95
+java 90
+jupyter 65
+django 75
+database 50
+data science 85
+algorithm 70
+autocomplete 40
